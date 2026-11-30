@@ -42,9 +42,9 @@ version(object, ...)
     \item \code{\link[methods]{selectMethod}} for getting the definition of
           a specific method.
 
-    \item \link[msa]{version,MsaMetaData-method} in the \pkg{msa} package
+    \item \code{version,MsaMetaData-method} in the \pkg{msa} package
           for an example of a specific \code{version} method (defined for
-          \link[msa]{MsaMetaData} objects).
+          \code{MsaMetaData} objects).
 
     \item \link{BiocGenerics} for a summary of all the generics defined
           in the \pkg{BiocGenerics} package.
@@ -54,10 +54,6 @@ version(object, ...)
 \examples{
 version
 showMethods("version")
-
-library(msa)
-showMethods("version")
-selectMethod("version", "MsaMetaData")
 }
 
 \keyword{methods}

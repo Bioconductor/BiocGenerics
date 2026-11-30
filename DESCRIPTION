@@ -26,8 +26,8 @@ Authors@R: c(
 Depends: R (>= 4.0.0), methods, utils, graphics, stats, generics
 Suggests: datasets, Biobase, S4Vectors, IRanges, S4Arrays, SparseArray,
 	DelayedArray, HDF5Array, ZarrArray, GenomicRanges, pwalign, Rsamtools,
-	AnnotationDbi, affy, affyPLM, DESeq2, flowClust, MSnbase, annotate,
-	MultipleAlignment, MultiAssayExperiment, msa, RUnit
+	AnnotationDbi, affy, DESeq2, MSnbase, annotate, MultipleAlignment,
+	MultiAssayExperiment, RUnit
 Collate: S3-classes-as-S4-classes.R
 	utils.R
 	normarg-utils.R

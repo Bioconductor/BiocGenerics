@@ -45,9 +45,9 @@ density(x, ...)
     \item \code{\link[methods]{selectMethod}} for getting the definition of
           a specific method.
 
-    \item \link[flowClust]{density,flowClust-method} in the \pkg{flowClust}
+    \item \code{density,flowClust-method} in the \pkg{flowClust}
           package for an example of a specific \code{density} method (defined
-          for \link[flowClust]{flowClust} objects).
+          for \code{flowClust} objects).
 
     \item \link{BiocGenerics} for a summary of all the generics defined
           in the \pkg{BiocGenerics} package.
