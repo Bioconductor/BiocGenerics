@@ -55,10 +55,10 @@ as.data.frame(x, row.names=NULL, optional=FALSE, ...)
 
     \item \link[S4Vectors]{as.data.frame,DataFrame-method} in the
           \pkg{S4Vectors} package, and
-          \link[IRanges]{as.data.frame,IntegerRanges-method} in the
-          \pkg{IRanges} package, for examples of specific \code{as.data.frame}
-          methods (defined for \link[S4Vectors]{DataFrame} and
-          \link[IRanges]{IntegerRanges} objects, respectively).
+          \link[GenomicRanges]{as.data.frame,GenomicRanges-method} in the
+          \pkg{GenomicRanges} package, for examples of specific
+          \code{as.data.frame} methods (defined for \link[S4Vectors]{DataFrame}
+          and \link[GenomicRanges]{GenomicRanges} objects, respectively).
 
     \item \link{BiocGenerics} for a summary of all the generics defined
           in the \pkg{BiocGenerics} package.
@@ -69,6 +69,11 @@ as.data.frame(x, row.names=NULL, optional=FALSE, ...)
 as.data.frame  # note the dispatch on the 'x' arg only
 showMethods("as.data.frame")
 selectMethod("as.data.frame", "ANY")  # the default method
+
+library(GenomicRanges)
+showMethods("as.data.frame")
+## The as.data.frame() method for GenomicRanges objects:
+selectMethod("as.data.frame", "GenomicRanges")
 }
 
 \keyword{methods}
