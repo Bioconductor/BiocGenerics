@@ -18,7 +18,8 @@
 }
 
 \usage{
-order(..., na.last=TRUE, decreasing=FALSE, method=c("auto", "shell", "radix"))
+order(..., na.last=TRUE, decreasing=FALSE,
+           method=c("auto", "shell", "radix"))
 }
 
 \arguments{
@@ -73,9 +74,10 @@ order(..., na.last=TRUE, decreasing=FALSE, method=c("auto", "shell", "radix"))
     \item \code{\link[methods]{selectMethod}} for getting the definition of
           a specific method.
 
-    \item \link[IRanges]{order,IntegerRanges-method} in the \pkg{IRanges}
-          package for an example of a specific \code{order} method (defined
-          for \link[IRanges]{IntegerRanges} objects).
+    \item \link[GenomicRanges]{order,GenomicRanges-method} in the
+          \pkg{GenomicRanges} package for an example of a specific
+          \code{order} method (defined for \link[GenomicRanges]{GenomicRanges}
+          objects).
 
     \item \link{BiocGenerics} for a summary of all the generics defined
           in the \pkg{BiocGenerics} package.
@@ -86,6 +88,11 @@ order(..., na.last=TRUE, decreasing=FALSE, method=c("auto", "shell", "radix"))
 order
 showMethods("order")
 selectMethod("order", "ANY")  # the default method
+
+library(GenomicRanges)
+showMethods("order")
+## The order() method for GenomicRanges objects:
+selectMethod("order", "GenomicRanges")
 }
 
 \keyword{methods}
